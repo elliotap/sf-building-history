@@ -1,0 +1,153 @@
+.aerial {
+  margin: 16px 0 0;
+}
+
+.frame {
+  overflow: hidden;
+  border-radius: 8px;
+  background: #d2d9de;
+}
+
+/* Drawn at a fixed size, and centered when the panel is wider or narrower. */
+.tiles {
+  position: relative;
+  left: 50%;
+  overflow: hidden;
+  transform: translateX(-50%);
+}
+
+.tiles img {
+  position: absolute;
+  max-width: none;
+}
+
+.tiles svg {
+  position: absolute;
+  inset: 0;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 5; /* the inner half is hidden */
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 1.5px rgb(0 0 0 / 0.9));
+}
+
+.aerial figcaption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.years {
+  display: flex;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.years button {
+  padding: 3px 10px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+}
+
+.years button[aria-pressed="true"] {
+  background: var(--ink);
+  color: #fff;
+}
+
+.years button:focus-visible {
+  outline-offset: -2px;
+}
+
+.history {
+  margin-top: 18px;
+}
+
+.history h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 620;
+}
+
+.set {
+  margin-top: 10px;
+}
+
+.set h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 550;
+}
+
+.set p,
+.list p,
+.quiet {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.strip {
+  display: flex;
+  gap: 6px;
+  margin: 8px -20px 0;
+  padding: 0 20px 6px;
+  overflow-x: auto;
+  list-style: none;
+  scroll-padding: 20px;
+}
+
+.strip li {
+  flex: none;
+}
+
+.strip a {
+  display: block;
+}
+
+.strip img {
+  display: block;
+  height: 120px;
+  min-width: 80px;
+  max-width: 240px;
+  border-radius: 6px;
+  background: #e9edf0;
+  object-fit: cover;
+}
+
+.rest {
+  height: 120px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #eef1f3;
+}
+
+.rest:hover {
+  background: #dfe4e8;
+}
+
+.list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.4;
+}
+
+.more {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

@@ -1,0 +1,37 @@
+{
+  "name": "sf-building-history",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint src scripts server",
+    "test": "node --test scripts/*.test.mjs server/*.test.ts",
+    "start": "node server/index.ts",
+    "data:fetch": "node scripts/fetch-data.mjs",
+    "data:records": "node scripts/fetch-records.mjs && node scripts/build-records.mjs",
+    "data:build": "node scripts/build-data.mjs",
+    "data": "npm run data:fetch && npm run data:build"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "maplibre-gl": "^6.23.1",
+    "pmtiles": "^4.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "oxlint": "^1.99.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.4.6"
+  }
+}
