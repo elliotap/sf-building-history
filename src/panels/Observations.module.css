@@ -1,0 +1,135 @@
+.section {
+  margin-top: 16px;
+}
+
+.section h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 620;
+}
+
+.section [role="alert"] {
+  margin: 8px 0 0;
+  color: #b3261e;
+}
+
+.entry {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.entry h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 620;
+}
+
+.entry img {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.comment {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.quiet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin: 4px 0 0;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.quiet button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.quiet .danger {
+  color: #b3261e;
+}
+
+.form label {
+  display: block;
+  margin: 12px 0 4px;
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.form textarea,
+.form input:not([type="file"]) {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #b9c2c9;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.form textarea {
+  display: block;
+  resize: vertical;
+}
+
+.form input[type="file"] {
+  width: 100%;
+  font-size: 13px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.primary,
+.secondary {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 550;
+}
+
+.primary {
+  flex: 1;
+  background: var(--ink);
+  color: #fff;
+}
+
+.section > .primary {
+  width: 100%;
+  margin-top: 14px;
+}
+
+.primary:hover {
+  background: #3a434b;
+}
+
+.primary:disabled {
+  background: #6b7680;
+  cursor: default;
+}
+
+.secondary {
+  background: #eef1f3;
+}
+
+.secondary:hover {
+  background: #dfe4e8;
+}
+
+/* Smaller text makes phones zoom in when a field is tapped. */
+@media (max-width: 760px) {
+  .form textarea,
+  .form input:not([type="file"]) {
+    font-size: 16px;
+  }
+}

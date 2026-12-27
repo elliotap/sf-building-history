@@ -1,0 +1,11 @@
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+.env.local
+
+# What people have added to the map. Back this up; nothing can rebuild it.
+/observations/
+
+# Rebuilt by `npm run data`
+/data/
